@@ -179,3 +179,5 @@ a{color:#075E6E;text-decoration:none}a:hover{color:#2A1F1D}
 /* page edges: no more pink when the page bounces */
 html{background:#D9EAF6}
 body{background:transparent}
+.hero .sub-cta{color:#075E6E;text-decoration:none;border-bottom:1px solid rgba(18,163,191,.5);transition:border-color .3s ease,color .3s ease}
+.hero .sub-cta:hover{color:#2A1F1D;border-bottom-color:#12A3BF}
