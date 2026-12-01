@@ -175,3 +175,7 @@ a{color:#075E6E;text-decoration:none}a:hover{color:#2A1F1D}
 #map-layer{z-index:2}
 .pin{z-index:1}
 .map-label{background:rgba(255,243,234,.95)}
+
+/* page edges: no more pink when the page bounces */
+html{background:#D9EAF6}
+body{background:transparent}

@@ -69,5 +69,9 @@ function t(){try{el.textContent=new Date().toLocaleTimeString('en-US',{timeZone:
 t();setInterval(t,15000);})();
 </script>
 <script src="/map.js"></script>
+<script>
+// overscroll colour: sky blue when bouncing at the top, midnight at the bottom
+(function(){var r=document.documentElement;function f(){r.style.backgroundColor=(window.scrollY+innerHeight/2>document.body.scrollHeight/2)?'#0E1128':'#D9EAF6';}f();addEventListener('scroll',f,{passive:true});addEventListener('resize',f);})();
+</script>
 </body>
 </html>
