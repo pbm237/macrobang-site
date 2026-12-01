@@ -171,3 +171,7 @@ a{color:#075E6E;text-decoration:none}a:hover{color:#2A1F1D}
 .ab-photo::after{content:'';display:block;height:34px}
 .ab-photo img{height:auto}
 .about .wrap{padding-bottom:clamp(80px,10vw,160px)}
+/* labels sit above the project pins so a pin never covers a city name */
+#map-layer{z-index:2}
+.pin{z-index:1}
+.map-label{background:rgba(255,243,234,.95)}
