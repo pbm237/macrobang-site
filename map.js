@@ -92,6 +92,9 @@
     map.appendChild(b); pinEls[k] = b;
   });
   map.parentNode.addEventListener('mouseleave', function () { paused = false; });
+  // keep arc lines ~1.4px on screen at any width (scaling the stroke, not the dash, so lines reach their end points)
+  function setStroke() { if (map.clientWidth) map.style.setProperty('--sw', (1400 / map.clientWidth).toFixed(3)); }
+  setStroke(); window.addEventListener('resize', setStroke);
 
   function label(text, q, side, color) {
     var d = document.createElement('div'); d.className = 'map-label'; d.textContent = text;
