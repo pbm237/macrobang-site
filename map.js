@@ -72,7 +72,7 @@
         {name:'',stops:[[55.75,37.62,E],[31.23,121.47,A],[35.68,139.69,A],[21.03,105.85,A],[-6.20,106.85,A]]}]}
     ];
 
-  var seq = ['ol', 'emb', 'hk', 'demi', 'zd', 'rezz', 'djj', 'skrl', 'gt', 'adid', 'treat', 'ps', 'ei', 'kk'];
+  var seq = ['ol', 'demi', 'emb', 'zd', 'rezz', 'hk', 'djj', 'skrl', 'treat', 'gt', 'ps', 'adid', 'ei', 'kk'];
   var map = document.getElementById('map'), layer = document.getElementById('map-layer');
   var nameEl = document.getElementById('cap-name'), tourEl = document.getElementById('cap-tours');
   var fadeEls = [layer, nameEl, tourEl];
