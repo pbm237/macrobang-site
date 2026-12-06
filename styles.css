@@ -211,16 +211,3 @@ body{background:transparent}
 
 /* no divider between the map and the name under it */
 .caption{border-top:0}
-
-/* ===== one effect: keep the map glow, drop the rest ===== */
-.grain,.stars{display:none!important}
-.caption{border-bottom:0!important}
-.site-footer,.dusk .site-footer{border-top:0!important}
-.map-label{background:#FFF3EA;border-radius:0}
-.dusk .names .list{text-shadow:none}
-.nm:hover,.nm:focus-visible,.nm.active{color:#FFF3EA;text-shadow:none;text-decoration:underline;text-decoration-color:#FF4F8B;text-decoration-thickness:2px;text-underline-offset:6px}
-.hero .sub-cta{border-bottom:0;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
-/* sky only at the top, one flat blush, then a short fade (about half a screen) into night */
-.page{background:linear-gradient(180deg,#D9EAF6 0%,#F3E1E8 14%,#F7D6D8 26%,#F7D6D8 100%)}
-.dusk{margin-top:0;animation:none;background:linear-gradient(180deg,rgba(247,214,216,0) 0,#C79AB4 90px,#6A5688 200px,#2E2C5A 320px,#14183A 440px,#14183A 100%)}
-.dusk-inner{padding-top:clamp(200px,16vw,260px)}
